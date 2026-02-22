@@ -1,0 +1,221 @@
+.resume-upload {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.resume-upload h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border-left: 4px solid #dc2626;
+  font-size: 14px;
+}
+
+.success-message {
+  background-color: #dcfce7;
+  color: #166534;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border-left: 4px solid #22c55e;
+  font-size: 14px;
+}
+
+.loading-message {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0a66c2;
+  font-weight: 500;
+  margin-top: 16px;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(10, 102, 194, 0.3);
+  border-top-color: #0a66c2;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Upload Section */
+.upload-section {
+  margin-bottom: 24px;
+}
+
+.drop-zone {
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #f9fafb;
+}
+
+.drop-zone:hover {
+  border-color: #0a66c2;
+  background-color: #eff6ff;
+}
+
+.drop-zone.active {
+  border-color: #0a66c2;
+  background-color: #dbeafe;
+}
+
+.drop-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.drop-text {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.drop-subtext {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Resume Section */
+.resume-section {
+  margin-bottom: 24px;
+}
+
+.resume-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #f9fafb;
+}
+
+.resume-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.resume-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+
+.resume-info {
+  flex: 1;
+  text-align: left;
+}
+
+.resume-info h3 {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  word-break: break-all;
+}
+
+.resume-meta {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-secondary,
+.btn-danger {
+  flex: 1;
+  padding: 10px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: white;
+}
+
+.btn-secondary {
+  color: #374151;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.btn-danger {
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #fee2e2;
+}
+
+.btn-secondary:disabled,
+.btn-danger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .resume-upload {
+    padding: 16px;
+  }
+
+  .drop-zone {
+    padding: 24px 16px;
+  }
+
+  .drop-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+  }
+
+  .drop-text {
+    font-size: 15px;
+  }
+
+  .resume-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .resume-icon {
+    text-align: center;
+    width: 100%;
+  }
+
+  .resume-actions {
+    flex-direction: column;
+  }
+}
